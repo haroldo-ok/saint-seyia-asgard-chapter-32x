@@ -1,0 +1,64 @@
+run 100
+hold up
+press a 3
+release up
+run 40
+press a 2
+run 80
+press a 2
+run 80
+press a 2
+run 80
+press a 2
+run 80
+press a 2
+run 80
+press a 2
+run 80
+shot clear
+hold down
+press a 2
+run 70
+press a 2
+run 70
+press a 2
+run 70
+release down
+shot d1
+hold right
+press a 2
+run 70
+press a 2
+run 70
+press a 2
+run 70
+release right
+shot r1
+hold down
+press a 2
+run 70
+press a 2
+run 70
+press a 2
+run 70
+release down
+shot d2
+hold left
+press a 2
+run 70
+press a 2
+run 70
+press a 2
+run 70
+release left
+shot l1
+hold down
+press a 2
+run 70
+release down
+shot d3
+hold right
+press a 2
+run 70
+release right
+shot r2

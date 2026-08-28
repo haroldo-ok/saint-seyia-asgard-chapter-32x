@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 Raintown Slickers 32X port contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+This licence covers the port's own code: src/, src-md/, tools/, tests/,
+ldscripts/ and the documentation.
+
+It does NOT cover:
+
+* "Raintown Slickers" itself - its maps, database, artwork, text and audio are
+  (c) CrimsonBulb (https://crimsonbulb.itch.io/raintown-slickers). No game data
+  is included in this archive; the build reads a copy you supply, and the ROM
+  it produces contains that copyrighted content. Treat the built .32x as a
+  personal conversion of the game you downloaded.
+* Boot foundation adapted from haroldo-ok/hexgl-32x (MIT):
+  src/crt0.s, src/sega_startup.inc, src/mars.h, src-md/m68k.s, src-md/m68k.ld,
+  ldscripts/mars.ld, tools/fixrom.py.
+* Test scaffolding adapted from haroldo-ok/sega-32x-skill-for-claude templates:
+  tests/harness.c, tests/run_tests.py, tests/verify_rom.py.
+
+See SOURCE_PROVENANCE.md for the full list.

@@ -1,0 +1,166 @@
+run 100
+press a 3
+run 60
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press down 2
+run 20
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+shot base
+hold right
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release right
+shot w0_right
+hold up
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release up
+shot w1_up
+hold left
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release left
+shot w2_left
+hold up
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release up
+shot w3_up
+hold right
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release right
+shot w4_right
+hold up
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release up
+shot w5_up
+hold left
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release left
+shot w6_left
+hold down
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release down
+shot w7_down
+hold right
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release right
+shot w8_right
+hold up
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+press a 2
+run 90
+release up
+shot w9_up

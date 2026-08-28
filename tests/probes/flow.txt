@@ -1,0 +1,59 @@
+run 100
+press a 3
+run 60
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+shot flow0
+press down 2
+run 20
+press a 2
+run 300
+shot flow1
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+shot flow2
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+shot flow3

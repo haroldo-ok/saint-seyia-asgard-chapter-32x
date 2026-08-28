@@ -1,0 +1,67 @@
+run 100
+press a 3
+run 60
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press down 2
+run 20
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 300
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+press a 2
+run 200
+shot p0_field
+hold left
+press a 2
+run 90
+release left
+shot p2_left
+press b 3
+run 150
+shot p3_menu
+press b 3
+run 150
+shot p5_close

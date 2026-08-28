@@ -1,0 +1,12 @@
+# build output
+obj/
+rom/*.32x
+
+# generated from the user-supplied game data - never commit
+src/assets_gen.h
+data-xml/
+
+# test artefacts
+tests/harness
+tests/out/
+tests/emu/*.so

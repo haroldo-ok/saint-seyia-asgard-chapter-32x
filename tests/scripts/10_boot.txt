@@ -1,0 +1,14 @@
+run 120
+shot title
+press a 3
+run 300
+shot splash52
+press down 2
+run 30
+press a 2
+run 60
+press a 2
+run 60
+press a 2
+run 300
+shot after_choice

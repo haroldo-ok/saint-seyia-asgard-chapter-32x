@@ -1,0 +1,17 @@
+run 80
+shot boot
+press a 3
+run 60
+shot title1
+press start 3
+run 120
+shot title_start
+press a 3
+run 300
+shot card
+press a 3
+run 300
+shot splash1
+press a 3
+run 300
+shot splash2

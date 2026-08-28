@@ -1,0 +1,150 @@
+* reading database
+  switches 300 vars 3360 -> NSD=300 NVAR=4096
+* collecting graphics (RM2K3)
+  chipsets ['PS_City_Trans', 'PS_City_Trans', 'Valhalla1', 'donjohn', 'snow']
+  charsets 46  faces 12  monsters 26  backdrops 6  pictures 101  panoramas 4
+  troops used: 36 of 51   movies skipped: 31   bgm skipped: 11
+  title=title4 gameover=gameover system=Blue
+  !! missing ChipSet/donjohn
+  !! missing CharSet/monster1
+  !! missing CharSet/protagonist2
+  !! missing FaceSet/Protagonist1
+  !! missing Backdrop/empty
+  !! missing Backdrop/snowfield
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Anger_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Anger_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Left_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Left_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Left_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Left_0003
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Right_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Right_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Right_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Attack_Right_0003
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Blue_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Blue_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Blue_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Orange_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Orange_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Projectile2_Orange_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Push_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0003
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0004
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0005
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0006
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Spawn_0007
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0000
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0001
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0002
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0003
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0004
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0005
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0006
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0007
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0008
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0009
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0010
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0011
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0012
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Vanish_0013
+  !! missing Picture/RPG_Hacker_Boss_Ganon_Walk_0000
+  !! missing Picture/RPG_Hacker_Hero_Green_Item_Got_0000
+  !! missing Picture/RPG_Hacker_Hero_Green_Up_0000
+  !! missing Picture/RPG_Hacker_Item_0000
+  !! missing Panorama/Dawn1
+  !! missing Title/title4
+  9609 distinct RGB555 colours
+* building tile atlas
+* packing sprites (row RLE)
+  LZ CharSet/Alberich: 73728 -> 14836 (288x256)
+  LZ CharSet/Asgard: 73728 -> 17212 (288x256)
+  LZ CharSet/Chara1: 73728 -> 18345 (288x256)
+  LZ CharSet/CharaCdZ: 73728 -> 16112 (288x256)
+  LZ CharSet/Crown1: 73728 -> 19205 (288x256)
+  LZ CharSet/Hagen: 73728 -> 14911 (288x256)
+  LZ CharSet/Hilda and Freya: 73728 -> 15116 (288x256)
+  LZ CharSet/Hyoga: 73728 -> 15473 (288x256)
+  LZ CharSet/Ikki: 73728 -> 15878 (288x256)
+  LZ CharSet/Mime: 73728 -> 15213 (288x256)
+  LZ CharSet/Monster2: 73728 -> 21988 (288x256)
+  LZ CharSet/Object1: 73728 -> 13969 (288x256)
+  LZ CharSet/Object2: 73728 -> 13589 (288x256)
+  LZ CharSet/People1: 73728 -> 17180 (288x256)
+  LZ CharSet/People3: 73728 -> 18007 (288x256)
+  LZ CharSet/Saori: 73728 -> 15892 (288x256)
+  LZ CharSet/Seiya: 73728 -> 15219 (288x256)
+  LZ CharSet/Seiya Sagitario: 73728 -> 12264 (288x256)
+  LZ CharSet/Shido e Bud: 73728 -> 15221 (288x256)
+  LZ CharSet/Shiryu: 73728 -> 14406 (288x256)
+  LZ CharSet/Shun: 73728 -> 15411 (288x256)
+  LZ CharSet/Siegfried: 73728 -> 14030 (288x256)
+  LZ CharSet/Thor: 73728 -> 15163 (288x256)
+  LZ CharSet/Untitledsss-1: 73728 -> 15927 (288x256)
+  LZ CharSet/back: 73728 -> 12611 (288x256)
+  LZ CharSet/fenrir: 73728 -> 14740 (288x256)
+  LZ CharSet/fenrir dead: 73728 -> 18035 (288x256)
+  LZ CharSet/sigmund: 73728 -> 13617 (288x256)
+  LZ CharSet/silver saint: 73728 -> 16345 (288x256)
+  LZ CharSet/sorento: 73728 -> 15634 (288x256)
+  LZ CharSet/wolf: 73728 -> 15853 (288x256)
+  LZ CharSet/wolf2: 73728 -> 14844 (288x256)
+  LZ Backdrop/Cave2: 76800 -> 30017 (320x240)
+  LZ Backdrop/Cave3: 76800 -> 31779 (320x240)
+  LZ Backdrop/Valhalla 1: 76800 -> 14194 (320x240)
+  crop Picture/Alberich throne 1376x1032 -> 320x240
+  crop Picture/Bado 384x480 -> 320x240
+  crop Picture/Fenrir Demo (1) 352x264 -> 320x240
+  crop Picture/Fenrir Demo (2) 352x264 -> 320x240
+  crop Picture/Fenrir Demo (3) 352x264 -> 320x240
+  crop Picture/Fenrir Demo (4) 352x264 -> 320x240
+  crop Picture/Fenrir Demo (5) 352x264 -> 320x240
+  crop Picture/Fenrir Demo 6 352x264 -> 320x240
+  crop Picture/Marin entre Kiki e Freya 640x480 -> 320x240
+  crop Picture/Shido 384x480 -> 320x240
+  crop Picture/Shura 320x446 -> 320x240
+  crop Picture/life seiya 2 480x240 -> 320x240
+  crop Picture/odin 320x432 -> 320x240
+  crop Picture/rescue 320x459 -> 320x240
+  crop Picture/secret 320x656 -> 320x240
+  crop Picture/sky 1280x846 -> 320x240
+  LZ Panorama/Valhalla 1: 76800 -> 14194 (320x240)
+  LZ GameOver/gameover: 76800 -> 20043 (320x240)
+  148 sheets, 1.55 MB packed
+* converting sound effects
+  !! missing Sound/Monster1
+  !! missing Sound/Absorption2
+  !! missing Sound/Earthquake1
+  !! missing Sound/Barrier
+  !! missing Sound/Blow1
+  !! missing Sound/Recovery4
+  skip voiceover Sound/seiya talk 1
+  !! missing Sound/Switch1
+  !! missing Sound/Water1
+  !! missing Sound/Holy9
+  !! missing Sound/RPG_Hacker_ZeldaLA_Earthquake_3
+  !! missing Sound/RPG_Hacker_ZeldaOOS_Ganon_Appears_1
+  !! missing Sound/RPG_Hacker_ZeldaOOS_Ganon_Teleport_1
+  !! missing Sound/RPG_Hacker_ZeldaLA_Shock_2
+  !! missing Sound/RPG_Hacker_ZeldaLA_Boss_Killed_1
+  !! missing Sound/RPG_Hacker_ZeldaOOS_Ganon_Explode_1
+  !! missing Sound/RPG_Hacker_ZeldaLA_Item_Got_1
+  !! missing Sound/RPG_Hacker_ZeldaLA_Get_Hurt_1
+  !! missing Sound/RPG_Hacker_ZeldaLA_Hit_Enemy_2
+  skip voiceover Sound/Marin talk skill
+  skip voiceover Sound/Ikki talk 2
+  skip voiceover Sound/seiya talk 2
+  skip voiceover Sound/seiya talk 3
+  skip voiceover Sound/seiya talk end
+  102 sound effects, 412.9 KB (18 missing)
+* generating Latin-1 font
+  0 latin-1 glyphs without pixels (fallbacks needed: no)
+* compiling event bytecode
+* converting maps
+  71 maps, 86403 cells, 402 unique tiles
+* writing assets.bin
+  assets.bin = 3.71 MB
+* writing assets_gen.h
+  done
